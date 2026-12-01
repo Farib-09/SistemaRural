@@ -19,9 +19,9 @@ SistemaRural es un prototipo de aplicación que permite gestionar información d
 - Registro y organización de citas médicas.
 - Control de horarios de atención.
 - Manejo de errores y excepciones.
--Asignación de personal de atención.
--Inventario de medicamentos.
--Registro de receta medica.
+- Asignación de personal de atención.
+- Inventario de medicamentos.
+- Registro de receta medica.
 
 ## Archivo principal
 
